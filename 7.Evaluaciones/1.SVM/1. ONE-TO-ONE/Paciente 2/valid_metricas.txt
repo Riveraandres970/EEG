@@ -1,0 +1,20 @@
+Métricas de evaluación:
+              precision    recall  f1-score   support
+
+     Clase_1       0.84      0.76      0.80       315
+     Clase_2       0.69      0.89      0.78       305
+     Clase_3       0.40      0.32      0.35       335
+     Clase_4       0.52      0.34      0.41       326
+     Clase_5       0.52      0.72      0.61       311
+
+    accuracy                           0.60      1592
+   macro avg       0.59      0.61      0.59      1592
+weighted avg       0.59      0.60      0.58      1592
+
+
+Matriz de confusión:
+[[240,   9,  15,   8,  43],
+ [  2, 270,  24,   6,   3],
+ [ 10,  55, 107,  67,  96],
+ [ 17,  55,  80, 112,  62],
+ [ 18,   2,  44,  22, 225]]
